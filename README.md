@@ -7,12 +7,7 @@ Ruby implementations:
 * [JRuby](https://github.com/jruby/jruby) - The Ruby Programming Language on the JVM.
 * [mruby](https://github.com/mruby/mruby) - mruby is the lightweight implementation of the Ruby language.
 * [Opal](https://github.com/opal/opal#readme) - Opal is a Ruby to Javascript source-to-source compiler.
-* [GoRuby](https://github.com/goruby/goruby) - An implementation of Ruby written in Go.
-* [grubby](https://github.com/grubby/grubby) - Grubby is an experimental ruby written in Golang.
-* [Rubinius](https://github.com/rubinius/rubinius) - Rubinius is a modern language platform that supports a number of programming languages.
-* [Topaz](https://github.com/topazproject/topaz) - A high performance ruby, written in RPython
 * [Ruby-LLVM](https://github.com/ruby-llvm/ruby-llvm) - Ruby-LLVM is a Ruby language binding to the LLVM compiler infrastructure library.
-* [erruby](https://github.com/johnlinvc/erruby) - ruby on erlang.
 * [Artichoke](https://www.artichokeruby.org/) - Bundle Ruby applications into a single WASM binary, Ruby implementation in Rust.
 * [Natalie](https://github.com/natalie-lang/natalie) - Ruby to C++ compiler.
 
@@ -64,6 +59,11 @@ Ruby-inspired languages:
 * [ColdRuby](https://github.com/whitequark/coldruby) - ColdRuby is a compiler of Ruby 1.9 MRI bytecode, and a runtime written in JavaScript to aid in execution of Ruby code.
 * [Red Sun](https://github.com/jonathanbranam/redsun) - Red Sun - Ruby to Flash compiler and framework.
 * [emscripted-ruby](https://github.com/replit/emscripted-ruby) - Ruby 1.8.7 compiled to JavaScript.
+* [GoRuby](https://github.com/goruby/goruby) - An implementation of Ruby written in Go.
+* [grubby](https://github.com/grubby/grubby) - Grubby is an experimental ruby written in Golang.
+* [Rubinius](https://github.com/rubinius/rubinius) - Rubinius is a modern language platform that supports a number of programming languages.
+* [Topaz](https://github.com/topazproject/topaz) - A high performance ruby, written in RPython
+* [erruby](https://github.com/johnlinvc/erruby) - ruby on erlang.
 ### web archived
 * [Alumina](https://web.archive.org/web/20050418024635/http://www.alumina-vm.org:8080/AluminaWiki) - (description unavailable)
 * [rb2js](https://web.archive.org/web/20161228094453/http://rb2js.rubyforge.org) - Ruby to JavaScript.
